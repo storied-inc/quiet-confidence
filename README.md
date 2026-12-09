@@ -263,12 +263,18 @@ Quiet Confidence sets the voice register a document carries. Disciplined Specula
 
 It's delivered as an engagement with Storied, not as something you install. [storiedinc.com](https://storiedinc.com)
 
+## Read, Use, Become
+
+- **Read:** [The Narrative](https://thenarrative.storiedinc.com), Michael Margolis's newsletter on narrative, AI, and the language companies run on
+- **Use:** [Storied AI](https://www.storiedinc.com/storied-ai) runs Storied's narrative method inside Claude and ChatGPT. In private beta
+- **Become:** [Certified Narrative Architect](https://www.storiedinc.com/maven), the path from storyteller to Narrative Architect
+
 ## License
 
 [CC BY 4.0](LICENSE). Use it, adapt it, drop it into your own `voice.md`. Attribution is required by the license and takes one line.
 
 ---
 
-Quiet Confidence v3.4 © 2026 Get Storied, Inc. Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Quiet Confidence v3.5 © 2026 Get Storied, Inc. Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

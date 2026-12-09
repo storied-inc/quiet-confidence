@@ -261,4 +261,6 @@ I published this one because the register travels. It's as useful across a cap t
 
 ---
 
-Quiet Confidence v3.2 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+**Sharing this?** Keep this line with it: Adapted from Quiet Confidence by Michael Margolis, Storied. CC BY 4.0. github.com/storied-inc/quiet-confidence
+
+Quiet Confidence v3.3 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® and Narrative Intelligence® are registered marks and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.

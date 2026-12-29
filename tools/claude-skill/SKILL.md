@@ -198,6 +198,7 @@ Cut these on sight, and name the cut in the underwriting.
 - Flattery of the counterpart's words, and validation lines ("your questions are the right ones")
 - Persuasion when the other side is already sold. Once they've said yes, write logistics
 - "I'm so sorry" or "Unfortunately" as a decline opener, and the apology spiral
+- "As promised," "as I mentioned," "as discussed." They report on the sender. Lead with the thing itself
 - Naming the org in a subject line when every recipient is inside it
 - Superlatives and absolutes where a specific, understated phrasing carries more authority
 - Telling the reader their own interior, what they feel or think or want. Name the situation, let the recognition be theirs
